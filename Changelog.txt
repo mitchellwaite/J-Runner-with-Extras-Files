@@ -7,6 +7,7 @@ V3.4.0 r8:
 - Added: Filesystem and Mobile.dat extraction tabs in debug mode
 - Added: RGLoader (17489_RGL) and XDKBuild (17489) now supported on JTAGs (KDNet brick bug resolved)
 - Added: PicoFlasher V4+ erase function, support for PicoFlasher V5 with performance enhancements
+- Added: XeLL now supports updflash.bin on 4gb eMMC consoles
 - Added: Zeus/Kronos GPU patch option for Xenon/Zephyr/Falcon with a Zeus or Kronos GPU retrofit
 - Changed: All patch sets now use the memory protection patch from PeerPressure that does not require toggling
 - Changed: Dashboard 6770 has replaced dashboard 6717
