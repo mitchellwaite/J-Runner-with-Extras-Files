@@ -17,7 +17,7 @@ V3.4.0 r8:
 - Fixed: Corona WB glitch2m patch
 - Fixed: Resolved an issue with OpenXenium flashing
 - Fixed: RGLoader now allows retrieval of any key from the KV with XeKeysGetKey
-- Fixed: Zephyr JTAG images now use CB 4580 for compatibility with LDV 5 CPUs
+- Fixed: Zephyr JTAG images now use CB 4580 for compatibility with LDV 5 CPUs (Thanks to Eggy for testing this!)
 
 V3.4.0 r7:
 - Fixed: Use the old drive auth patch for 17559 XL HDD patch only
