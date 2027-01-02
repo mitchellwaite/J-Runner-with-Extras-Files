@@ -17,6 +17,7 @@ V3.5.0:
 - Fixed: E79 error when building an 1888 DevGL or Glitch2m image
 - Fixed: RGLoader 17489 now ships the correct xbdm.xex and xstudio.xex (Should resolve issues on 1GB consoles)
 - Fixed: RGLoader rglXam.rglp corrected to remove an erroneous patch
+- Fixed: RGLoader will no longer hang when RGLoader.ini or the default rglXam.rglp are missing
 - Fixed: Syscall 0 execute_code operation fixed, blobs can now return from the syscall properly (Thanks to Grimdoomer for the patch source)
 
 V3.5.0 Bundled xeBuild changes:
